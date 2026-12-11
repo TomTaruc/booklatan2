@@ -368,14 +368,18 @@ public class ReservationDAO extends DataAccessObject {
                 reservation.setReservationID(reservationId);
             }
             
-            // Insert books
+            // Insert books and mark each book as reserved (RQ-11)
             if (reservation.getBooks() != null && !reservation.getBooks().isEmpty()) {
                 pstmt = con.prepareStatement("INSERT INTO reservationbook (resID, bookID) VALUES (?, ?)");
+                PreparedStatement bookStmt = con.prepareStatement("UPDATE book SET _status = 'reserved' WHERE bookID = ?");
                 for (Book book : reservation.getBooks()) {
                     pstmt.setInt(1, reservationId);
                     pstmt.setInt(2, book.getBookID());
                     pstmt.executeUpdate();
+                    bookStmt.setInt(1, book.getBookID());
+                    bookStmt.executeUpdate();
                 }
+                bookStmt.close();
             }
             
             con.commit();
@@ -384,12 +388,16 @@ public class ReservationDAO extends DataAccessObject {
         }
         catch (Exception ex) {
             try {
-                con.rollback();
+                if (con != null) {
+                    con.rollback();
+                    con.close();
+                }
             } catch (SQLException rollbackEx) {
                 rollbackEx.printStackTrace();
             }
             JOptionPane.showMessageDialog(null, ex.toString(), "Error", JOptionPane.ERROR_MESSAGE);
             ex.printStackTrace();
+            throw new RuntimeException("Failed to save reservation: " + ex.getMessage(), ex);
         }
     }
 
@@ -473,17 +481,37 @@ public class ReservationDAO extends DataAccessObject {
     public void updateReservationStatus(int reservationID, Reservation.ReservationStatus status) {
         con = super.getConnection();
         try {
+            con.setAutoCommit(false);
             pstmt = con.prepareStatement("UPDATE reservation SET _status = ? WHERE resID = ?");
             pstmt.setString(1, status.name().toLowerCase());
             pstmt.setInt(2, reservationID);
             pstmt.executeUpdate();
-            
             pstmt.close();
+
+            if (status == Reservation.ReservationStatus.CANCELLED) {
+                pstmt = con.prepareStatement(
+                    "UPDATE book b JOIN reservationbook rb ON b.bookID = rb.bookID SET b._status = 'available' WHERE rb.resID = ?"
+                );
+                pstmt.setInt(1, reservationID);
+                pstmt.executeUpdate();
+                pstmt.close();
+            }
+
+            con.commit();
             con.close();
         }
         catch (Exception ex) {
+            try {
+                if (con != null) {
+                    con.rollback();
+                    con.close();
+                }
+            } catch (SQLException rollbackEx) {
+                rollbackEx.printStackTrace();
+            }
             JOptionPane.showMessageDialog(null, ex.toString(), "Error", JOptionPane.ERROR_MESSAGE);
             ex.printStackTrace();
+            throw new RuntimeException("Failed to update reservation status: " + ex.getMessage(), ex);
         }
     }
 

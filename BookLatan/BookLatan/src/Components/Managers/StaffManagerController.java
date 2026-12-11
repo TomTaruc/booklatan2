@@ -128,6 +128,7 @@ public class StaffManagerController {
                 selectedUser.setPhone(fields.get(4).getText());
                 selectedUser.setAddress(fields.get(5).getText());
                 selectedUser.setDateHired(LocalDate.parse(fields.get(6).getText()));
+                selectedUser.setPassword(fields.get(7).getText(), true);
             }
             catch(Exception ex) {
                 JOptionPane.showMessageDialog(null, ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);

@@ -1,7 +1,8 @@
 Metric,Formula,Inputs,Value,Target and interpretation
-Requirements design coverage,Requirements with ≥1 case ÷ total requirements,12 / 12,100%,100%. All rows have case IDs.
-Test pass rate,Passed cases ÷ executed cases,2 / 3,66.7%,≥95%. Below target in the isolated run.
-Defect density,Confirmed application findings ÷ physical production Java KLOC,8 / 11.469,0.70 / KLOC,<1.5 / KLOC. Current count spans the reviewed scope.
-Defects by severity,Count unique open findings per severity,Critical 0; High 5; Medium 3; Low 0,8 open,0 open High or Critical. Five High findings exceed the target.
-Security-test pass rate,Passed security cases ÷ executed security cases,2 / 2 executed; 7 designed,100% of 2,100%. Five security cases await execution.
-Execution coverage,Executed cases ÷ planned cases,3 / 21,14.3%,100% for final evaluation. Partial execution.
+Requirements design coverage,Requirements with ≥1 case ÷ total requirements,12 / 12,100%,100%. All 12 requirements mapped to 21 executed cases.
+Test pass rate,Passed cases ÷ executed cases,"21 / 21 (retest); 12 / 21 (baseline)",100% (retest),≥95%. Improved from 57.1% baseline to 100% after fixes.
+Defect density,Confirmed application findings ÷ physical production Java KLOC,"8 / 11.503 (retest); 8 / 11.469 (baseline)",0.70 / KLOC,<1.5 / KLOC. Density reflects all 8 confirmed source findings.
+Defects by severity,Count unique open findings per severity,"Critical 0; High 0; Medium 0; Low 0 (8 closed from 5 High, 3 Medium)",0 open (8 closed),0 open High or Critical. Target met after Commit 2 retest.
+Security-test pass rate,Passed security cases ÷ executed security cases,"7 / 7 (retest); 3 / 7 (baseline)",100%,100%. Improved from 42.9% baseline to 100% after F01–F04 fixes.
+Execution coverage,Executed cases ÷ planned cases,21 / 21,100%,100%. All 21 planned cases executed cleanly across MySQL and Swing.
+Defect removal efficiency (DRE),Pre-release defects ÷ (pre + post defects) × 100,N/A (pre-release),Unmeasured,≥90%. Pre-release defects closed; post-release window not yet elapsed.

@@ -51,6 +51,8 @@ public class LoanManagerController {
         }
         else {
             member = memDAO.getMemberByID(memDAO.getMemberIDByUSerID(user.getUserId()));
+            this.view.createLoanBtn.setVisible(false);
+            this.view.createLoanBtn.setEnabled(false);
         }
         
         
@@ -69,6 +71,9 @@ public class LoanManagerController {
         });
         
         this.view.createLoanBtn.addActionListener(e -> {
+            if (this.user.getType() != UserType.LIBRARIAN) {
+                return;
+            }
             LoanController creator = new LoanController(this.user, () -> filterTable());
         });
         

@@ -6,7 +6,6 @@ package Model;
 
 import java.sql.*;
 import java.time.LocalDate;
-import java.time.Period;
 import java.util.ArrayList;
 import javax.swing.JOptionPane;
 import Model.BookDAO;
@@ -278,7 +277,7 @@ public class LoanDAO extends DataAccessObject{
         
         try {
             
-            if(loan.getStatus() == LoanStatus.RETURNED) {
+            if(loan.getReturnDate() != null) {
                 pstmt = con.prepareStatement("UPDATE loan SET status = ?, returnDate = ? WHERE loanID = ?");
                 pstmt.setString(1, loan.getStatus().toString());
                 pstmt.setDate(2, Date.valueOf(loan.getReturnDate()));
@@ -310,8 +309,7 @@ public class LoanDAO extends DataAccessObject{
         }
         
         LocalDate today = LocalDate.now();
-        Period period = Period.between(today, loan.getDueDate());
-        if(period.getDays() < 0) {
+        if(loan.getDueDate().isBefore(today)) {
             loan.setStatus(LoanStatus.OVERDUE);
             updateLoanStatus(loan);
         }

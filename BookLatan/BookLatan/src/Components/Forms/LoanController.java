@@ -43,6 +43,10 @@ public class LoanController {
     private Runnable updateTable;
     
     public LoanController(User user, Runnable updateTable) {
+        if (user == null || user.getType() != UserType.LIBRARIAN) {
+            JOptionPane.showMessageDialog(null, "Only librarians can issue loans.", "Access Denied", JOptionPane.ERROR_MESSAGE);
+            return;
+        }
         this.view = new LoanForm(user.getType());
         this.memberDAO = new UserMemberDAO();
         this.bookDAO = new BookDAO();
@@ -175,6 +179,10 @@ public class LoanController {
         });
         
         this.view.loanBook.addActionListener(e -> {
+            if (user.getType() != UserType.LIBRARIAN) {
+                JOptionPane.showMessageDialog(view, "Only librarians can issue loans.", "Access Denied", JOptionPane.ERROR_MESSAGE);
+                return;
+            }
             if(view.memberNameField.getText().trim().isEmpty()) {
                 JOptionPane.showMessageDialog(view, "Member name and id must not be empty", "Validation Error", JOptionPane.ERROR_MESSAGE);
                 return;

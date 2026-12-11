@@ -39,7 +39,6 @@ public class AdminApplication extends Application {
         Map<String, String> menuItems = new LinkedHashMap<>();
         menuItems.put("Books", "./src/Images/bookcataglo2.png");
         menuItems.put("Members", "./src/Images/members.png");
-        menuItems.put("Reservations", "./src/Images/bookreservation.png");
         menuItems.put("Staff", "./src/Images/members.png");
 
         sidebar = new Sidebar(this.getSize());

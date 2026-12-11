@@ -54,13 +54,6 @@ public class LoginController {
         
     }
     
-    //Delete this
-    public void bypassLib() {
-    view.getUsernameField().setText("JrPanti");
-    view.getPasswordField().setText("AuditDemo!123");
-    loginEvent();
-    }
-    
     private void loginEvent() {
         //Declaration of Variables
         User user;
@@ -77,6 +70,9 @@ public class LoginController {
 
         //Check if either fields of user input is empty.
         if (username.isEmpty() || password.isEmpty()) {
+            view.getUsernameField().setEditable(true);
+            view.getPasswordField().setEditable(true);
+            view.getLoginButton().setEnabled(true);
             view.showError("Please enter username and password.");
             return; // If empty then don't login.
         }

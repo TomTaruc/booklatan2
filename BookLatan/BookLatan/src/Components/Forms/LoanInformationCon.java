@@ -14,7 +14,7 @@ import Model.Member;
 import Model.Staff;
 import Model.UserMemberDAO;
 import java.time.LocalDate;
-import java.time.Period;
+import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import javax.swing.JOptionPane;
 
@@ -59,12 +59,12 @@ public class LoanInformationCon {
         
         if(loan.getStatus() == LoanStatus.OVERDUE) {
             LocalDate today = LocalDate.now();
-            Period period = Period.between(today, loan.getDueDate());
+            long overdueDays = Math.max(0L, ChronoUnit.DAYS.between(loan.getDueDate(), today));
             double minimumFine  = 15.75d;
-            double totalFine = minimumFine * Math.abs(period.getDays());
+            double totalFine = minimumFine * overdueDays;
             String description;
             
-            int confirm = JOptionPane.showConfirmDialog(view, member.getName() + "'s loan is " + Math.abs(period.getDays()) + " days overdue. Would you like to issue a fine?", "Overdue Book", JOptionPane.YES_NO_OPTION);
+            int confirm = JOptionPane.showConfirmDialog(view, member.getName() + "'s loan is " + overdueDays + " days overdue. Would you like to issue a fine?", "Overdue Book", JOptionPane.YES_NO_OPTION);
             
             if(confirm == JOptionPane.YES_OPTION) {
                 this.view.dispose();
