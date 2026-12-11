@@ -1,0 +1,7 @@
+Metric,Formula,Inputs,Value,Target and interpretation
+Requirements design coverage,Requirements with ≥1 case ÷ total requirements,12 / 12,100%,100%. All rows have case IDs.
+Test pass rate,Passed cases ÷ executed cases,2 / 3,66.7%,≥95%. Below target in the isolated run.
+Defect density,Confirmed application findings ÷ physical production Java KLOC,8 / 11.469,0.70 / KLOC,<1.5 / KLOC. Current count spans the reviewed scope.
+Defects by severity,Count unique open findings per severity,Critical 0; High 5; Medium 3; Low 0,8 open,0 open High or Critical. Five High findings exceed the target.
+Security-test pass rate,Passed security cases ÷ executed security cases,2 / 2 executed; 7 designed,100% of 2,100%. Five security cases await execution.
+Execution coverage,Executed cases ÷ planned cases,3 / 21,14.3%,100% for final evaluation. Partial execution.

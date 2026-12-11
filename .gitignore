@@ -1,0 +1,15 @@
+# Secrets and local environment files
+.env
+**/.env
+*.env
+
+# Build outputs
+**/target/
+**/build/
+**/*.class
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

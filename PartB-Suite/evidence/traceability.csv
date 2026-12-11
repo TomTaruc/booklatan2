@@ -1,0 +1,13 @@
+RQ,Requirement,Module,Check,Tests,Evidence
+01,"Require explicit sign-in, reject invalid input and allow retry.","Main, LoginController, AuthDAO",D1,"BC-01, BC-02, BC-06","F01, F02"
+02,Apply role menus. Restrict loan issuance to librarians.,"MemAppCon, LoanManagerController",D2,"BC-07, TT-03",F03
+03,"Persist member creation, update and deletion.",UserMemberDAO,D3,BC-03,Open test
+04,Persist staff details and edited passwords.,"StaffManagerController, UserStaffDAO",D3,"BC-04, BC-05",F04
+05,"Save the selected member, book and due date.","LoanController, LoanDAO",C1,GD-01,Schema gap
+06,Use total elapsed days for overdue status and the suggested fine.,"LoanDAO, LoanInformationCon",C2,"GD-02, GD-03","F05, F06"
+07,"Persist the return date for Pending, Overdue and Fined loans.","LoanInformationCon, LoanDAO",C1,"GD-04, GD-05",F07
+08,Set a linked loan to Fined. Release its books on deletion.,"FineFormCon, LoanInformationCon, LoanDAO",C3,"GD-06, GD-07",Open tests
+09,Make saved books discoverable by catalog search.,"BookManagerController, BookDAO",D4,"TT-01, TT-07",Open tests
+10,Save a reservation once and report failed saves accurately.,"ReservationDAO, MemberReservationsFormCon",C4,"TT-04, TT-06, TT-07",F08
+11,Check proposed availability transitions and claim behavior.,"ReservationsManagerController, ReservationDAO",C4,TT-05,Proposed
+12,"Restrict personal loans, reservations and fines to the signed-in member.","MemAppCon, LoanDAO, ReservationDAO, FineDAO","D2, C5",TT-02,Open test

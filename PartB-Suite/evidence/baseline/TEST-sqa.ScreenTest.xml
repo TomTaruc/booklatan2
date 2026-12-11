@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="sqa.ScreenTest" time="20.375" tests="3" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="sun.awt.enableExtraMouseButtons" value="true"/>
+    <property name="java.class.path" value="C:\Users\motar\.gemini\antigravity\scratch\booklatan2\PartB-Suite\target\test-classes;C:\Users\motar\.gemini\antigravity\scratch\booklatan2\PartB-Suite\target\classes;C:\Users\motar\.m2\repository\io\github\cdimascio\dotenv-java\3.0.0\dotenv-java-3.0.0.jar;C:\Users\motar\.m2\repository\com\mysql\mysql-connector-j\9.3.0\mysql-connector-j-9.3.0.jar;C:\Users\motar\.m2\repository\com\google\protobuf\protobuf-java\4.29.0\protobuf-java-4.29.0.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\motar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\motar\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\motar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\motar\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\motar\.m2\repository\org\assertj\assertj-swing\3.17.1\assertj-swing-3.17.1.jar;C:\Users\motar\.m2\repository\org\assertj\assertj-core\3.17.2\assertj-core-3.17.2.jar;C:\Users\motar\.m2\repository\org\easytesting\fest-util\1.2.5\fest-util-1.2.5.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Manila"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="PH"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\motar\AppData\Local\Temp\surefire3516888318513122002\surefirebooter-20261211191649595_3.jar C:\Users\motar\AppData\Local\Temp\surefire3516888318513122002 2026-12-11T19-16-48_692-jvmRun1 surefire-20261211191649595_1tmp surefire_0-20261211191649595_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="ScreenTest,SystemUatTest"/>
+    <property name="surefire.test.class.path" value="C:\Users\motar\.gemini\antigravity\scratch\booklatan2\PartB-Suite\target\test-classes;C:\Users\motar\.gemini\antigravity\scratch\booklatan2\PartB-Suite\target\classes;C:\Users\motar\.m2\repository\io\github\cdimascio\dotenv-java\3.0.0\dotenv-java-3.0.0.jar;C:\Users\motar\.m2\repository\com\mysql\mysql-connector-j\9.3.0\mysql-connector-j-9.3.0.jar;C:\Users\motar\.m2\repository\com\google\protobuf\protobuf-java\4.29.0\protobuf-java-4.29.0.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\motar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\motar\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\motar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\motar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\motar\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\motar\.m2\repository\org\assertj\assertj-swing\3.17.1\assertj-swing-3.17.1.jar;C:\Users\motar\.m2\repository\org\assertj\assertj-core\3.17.2\assertj-core-3.17.2.jar;C:\Users\motar\.m2\repository\org\easytesting\fest-util\1.2.5\fest-util-1.2.5.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\motar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\motar\.gemini\antigravity\scratch\booklatan2\PartB-Suite"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.headless" value="false"/>
+    <property name="surefire.real.class.path" value="C:\Users\motar\AppData\Local\Temp\surefire3516888318513122002\surefirebooter-20261211191649595_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="motar"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\motar\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\motar\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="C:\Users\motar\.gemini\antigravity\scratch\booklatan2\PartB-Suite"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\motar\.gemini\antigravity\plugin_cli_shims\agy-plugin-cli-3126034140;C:/Users/motar/.gemini/antigravity/bin;C:\Program Files\Java\jdk-17\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\sqlite;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\motar\Downloads\sqlite3;C:\apache-maven-3.6.3\bin;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\motar\.local\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\motar\AppData\Local\Microsoft\WindowsApps;C:\Users\motar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\motar\AppData\Roaming\npm;C:\Program Files\Git\cmd;C:\Users\motar\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\motar\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\motar\AppData\Local\Unity\bin;C:\Users\motar\AppData\Local\Programs\Ollama;C:/Users/motar/.gemini/antigravity/plugin_bin/gdrive;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+    <property name="maven.test.failure.ignore" value="true"/>
+  </properties>
+  <testcase name="memberAccess" classname="sqa.ScreenTest" time="11.402">
+    <failure message="Member can access the loan issuance control ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Member can access the loan issuance control ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at sqa.ScreenTest.memberAccess(ScreenTest.java:54)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+]]></failure>
+    <system-out><![CDATA[Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] loadBooks() fetched 3 books from DB
+[DEBUG] updateTable() called with 3 books
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] Processing book ID: 11, Title: SQA Indigo, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] Loaded 1 authors for book 11
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 11 - SQA Indigo
+[DEBUG] Processing book ID: 12, Title: SQA Coral, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] Loaded 1 authors for book 12
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 12 - SQA Coral
+[DEBUG] Processing book ID: 13, Title: SQA Amber, Status: LOANED
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] Loaded 1 authors for book 13
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 13 - SQA Amber
+[DEBUG] Table refresh completed. Total rows: 3
+]]></system-out>
+  </testcase>
+  <testcase name="catalog" classname="sqa.ScreenTest" time="3.186">
+    <system-out><![CDATA[Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] loadBooks() fetched 3 books from DB
+[DEBUG] updateTable() called with 3 books
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] Processing book ID: 11, Title: SQA Indigo, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] Loaded 1 authors for book 11
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 11 - SQA Indigo
+[DEBUG] Processing book ID: 12, Title: SQA Coral, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] Loaded 1 authors for book 12
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 12 - SQA Coral
+[DEBUG] Processing book ID: 13, Title: SQA Amber, Status: LOANED
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] Loaded 1 authors for book 13
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 13 - SQA Amber
+[DEBUG] Table refresh completed. Total rows: 3
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] updateTable() called with 3 books
+[DEBUG] Processing book ID: 13, Title: SQA Amber, Status: LOANED
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] Loaded 1 authors for book 13
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 13 - SQA Amber
+[DEBUG] Processing book ID: 12, Title: SQA Coral, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] Loaded 1 authors for book 12
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 12 - SQA Coral
+[DEBUG] Processing book ID: 11, Title: SQA Indigo, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] Loaded 1 authors for book 11
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 11 - SQA Indigo
+[DEBUG] Table refresh completed. Total rows: 3
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] updateTable() called with 1 books
+[DEBUG] Processing book ID: 11, Title: SQA Indigo, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] Loaded 1 authors for book 11
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 11 - SQA Indigo
+[DEBUG] Table refresh completed. Total rows: 1
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] updateTable() called with 3 books
+[DEBUG] updateTable() called with 0 books
+[DEBUG] Processing book ID: 13, Title: SQA Amber, Status: LOANED
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] Loaded 1 authors for book 13
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 13 - SQA Amber
+[DEBUG] Processing book ID: 12, Title: SQA Coral, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] Loaded 1 authors for book 12
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 12 - SQA Coral
+[DEBUG] Processing book ID: 11, Title: SQA Indigo, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] Loaded 1 authors for book 11
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 11 - SQA Indigo
+[DEBUG] Table refresh completed. Total rows: 3
+[DEBUG] Table refresh completed. Total rows: 0
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:03 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+]]></system-err>
+  </testcase>
+  <testcase name="isolation" classname="sqa.ScreenTest" time="5.731">
+    <system-out><![CDATA[Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] loadBooks() fetched 3 books from DB
+[DEBUG] updateTable() called with 3 books
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] Processing book ID: 11, Title: SQA Indigo, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] Loaded 1 authors for book 11
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 11 - SQA Indigo
+[DEBUG] Processing book ID: 12, Title: SQA Coral, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] Loaded 1 authors for book 12
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 12 - SQA Coral
+[DEBUG] Processing book ID: 13, Title: SQA Amber, Status: LOANED
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] Loaded 1 authors for book 13
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 13 - SQA Amber
+[DEBUG] Table refresh completed. Total rows: 3
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] loadBooks() fetched 3 books from DB
+[DEBUG] updateTable() called with 3 books
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+Checking MySQL JDBC driver: 
+Success! You may now use MySQL JDBC
+[DEBUG] Processing book ID: 11, Title: SQA Indigo, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 11 returned 1 authors
+[DEBUG] Loaded 1 authors for book 11
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 11 - SQA Indigo
+[DEBUG] Processing book ID: 12, Title: SQA Coral, Status: AVAILABLE
+[DEBUG] getAllAuthors for book 12 returned 1 authors
+[DEBUG] Loaded 1 authors for book 12
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 12 - SQA Coral
+[DEBUG] Processing book ID: 13, Title: SQA Amber, Status: LOANED
+[DEBUG] getAllAuthors for book 13 returned 1 authors
+[DEBUG] Loaded 1 authors for book 13
+[DEBUG] Authors string: Fixture Author
+[DEBUG] Publisher loaded: SQA Press (ID: 1)
+[DEBUG] Adding row for book: 13 - SQA Amber
+[DEBUG] Table refresh completed. Total rows: 3
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 7:17:07 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:07 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:08 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+Dec 11, 2026 7:17:08 PM org.assertj.swing.monitor.ProtectingTimerTask handleException
+WARNING: Exception thrown by a TimerTask
+java.lang.reflect.InaccessibleObjectException: Unable to make field int java.util.TimerTask.state accessible: module java.base does not "opens java.util" to unnamed module @631330c
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:70)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles$SetAccessibleAction.run(Accessibles.java:60)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:318)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.setAccessible(Accessibles.java:57)
+	at org.assertj.swing.dependency.fest_reflect.util.Accessibles.makeAccessible(Accessibles.java:46)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.verifyCorrectType(Invoker.java:98)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.createInvoker(Invoker.java:74)
+	at org.assertj.swing.dependency.fest_reflect.field.Invoker.newInvoker(Invoker.java:68)
+	at org.assertj.swing.dependency.fest_reflect.field.FieldType.in(FieldType.java:74)
+	at org.assertj.swing.monitor.ProtectingTimerTask.isCanceled(ProtectingTimerTask.java:54)
+	at org.assertj.swing.monitor.ProtectingTimerTask.run(ProtectingTimerTask.java:41)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+]]></system-err>
+  </testcase>
+</testsuite>
